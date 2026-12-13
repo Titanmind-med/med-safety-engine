@@ -12,6 +12,6 @@
     "build": "npm run generate && npm run check"
   },
   "keywords": ["clinical", "medication", "safety", "cdss", "beers", "drug-interactions"],
-  "author": "Dr. Tae / Seven Star Medical Group",
+  "author": "Dr. Tae / TitanMind",
   "license": "MIT"
 }
